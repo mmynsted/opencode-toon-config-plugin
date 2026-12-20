@@ -26,5 +26,8 @@ npm-debug.log*
 # Local development — cloned OpenCode source for reference
 opencode/
 
+# dekko code map cache (regenerated on read)
+.dekko/
+
 # Internal research notes
 docs/

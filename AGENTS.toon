@@ -38,3 +38,10 @@ artifacts:
 workflow:
   edit_plugin: "src/index.ts -> just check -> just test-plugin -> restart opencode"
   edit_heuristic: "src/heuristic.ts -> just check -> just test-heuristic"
+
+code_navigation:
+  tool: "dekko (tools.dekko.<name>), map cached in .dekko/ which is gitignored"
+  orient: "summary before exploring; outline before reading a file"
+  impact: "get_callers with budget set before changing a symbol; confirm removals or renames with rg"
+  shape_change: "get_subtypes and find_type_usages before changing an interface or type"
+  dist: "dist/ is excluded from the map by default; read src/ instead"

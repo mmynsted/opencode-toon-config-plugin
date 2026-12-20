@@ -54,6 +54,11 @@ demo:
 bench:
     bun scripts/compare-agents.ts
 
+# Triage open Dependabot PRs with `just ci` per branch (report-only; pass --apply to merge passing minor/patch)
+[group('scripts')]
+triage-deps *ARGS:
+    bash scripts/triage-dependabot.sh {{ARGS}}
+
 # Type-check then run all tests (CI equivalent)
 [group('combined')]
 ci: check test
