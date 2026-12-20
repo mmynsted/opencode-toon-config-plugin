@@ -97,7 +97,9 @@ echo
 if [ "$apply" = true ]; then
     while read -r number; do
         echo "triage: merging #$number (squash)"
-        gh pr merge "$number" --squash </dev/null
+        if ! gh pr merge "$number" --squash </dev/null; then
+            echo "triage: merge FAILED for #$number (conflict or branch protection)"
+        fi
     done <"$merge_file"
     echo "triage: merge step done. Major bumps were left open for review."
 else
