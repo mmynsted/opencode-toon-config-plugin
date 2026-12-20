@@ -43,13 +43,15 @@
     "@opencode/plugin": ">=2.0.0"
   },
   "devDependencies": {
-    "@opencode/ai": "^2.1.4",
-    "@opencode/plugin": "^2.5.1",
+    "@opencode/ai": "^2.6.5",
+    "@opencode/plugin": "^2.6.5",
     "@types/node": "^20.0.0",
     "gpt-tokenizer": "^4.1.0",
     "typescript": "^5.0.0"
   },
   "overrides": {
-    "zod": "^4.6.6"
+    "zod": "^4.6.6",
+    "ws": ">=8.23.0",
+    "tar": ">=8.0.2"
   }
 }
